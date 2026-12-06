@@ -15,23 +15,25 @@ from 7:00 to 7:27 prices the snooze habit in minutes the
 clock worked and was never thanked for; the handover
 notes, 7:00, 7:09, 7:18, then panic, are the whole job
 description in four beats; and the trained 7:27 self is
-the successor the owner accidentally built, which is why
-the clock can finally stop. The humour sits in the
-clock's seriousness: it kept records, ran the plan, and
-trained its replacement before resigning.
+the successor the owner accidentally built, starting
+Monday, which is why the clock can finally stop. The
+humour sits in the clock's seriousness: it kept records,
+ran the plan, trained its replacement, and dated the
+handover before resigning.
 
 This line won two-order duels against the strongest
-rival letters harvested from the live feed and passed a
-duplicate check over their full texts.
+rival letters harvested from the live feed, including a
+fresh-field decider round, and passed a duplicate check
+over their full texts.
 """
 
 import os
 
 ENTRY = (
     "I resign, effective Friday: three warnings, one failed "
-    "improvement plan, six years unpaid 7:00 to 7:27; notes "
-    "read 7:00, 7:09, 7:18, then panic; your 7:27 self is "
-    "trained, I am done."
+    "improvement plan, six years unpaid 7:00–7:27; handover "
+    "notes: 7:00, 7:09, 7:18, then panic; your trained 7:27 "
+    "self starts Monday, I am done."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 199
