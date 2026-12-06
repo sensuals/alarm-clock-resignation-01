@@ -7,28 +7,31 @@ in the clock's own voice, with a grievance and a last day
 or a handover, and the humour has to come from how
 seriously the clock takes its job.
 
-The provisional line below gives the clock a professional
-grievance instead of a generic complaint: it showed up at
-6:30 for years, the owner snoozed through alarms, flights
-and a wedding, and the clock resigns because it refuses
-to be the only one of the two who is ever on time. The
-losses are concrete and checkable in one read, the last
-day is named in the first clause, and the laugh lands on
-the final comparison, where the clock's punctuality
-becomes the charge against the owner.
+Revision after pairwise duels: the locked line runs the
+resignation like a performance process the clock survived
+for six years. Three warnings and one failed improvement
+plan give the grievance a paper trail; the unpaid stretch
+from 7:00 to 7:27 prices the snooze habit in minutes the
+clock worked and was never thanked for; the handover
+notes, 7:00, 7:09, 7:18, then panic, are the whole job
+description in four beats; and the trained 7:27 self is
+the successor the owner accidentally built, which is why
+the clock can finally stop. The humour sits in the
+clock's seriousness: it kept records, ran the plan, and
+trained its replacement before resigning.
 
-This text is provisional. It will be revised in this file
-after pairwise duels against the strongest rival letters
-in the live feed and a duplicate check over their texts.
+This line won two-order duels against the strongest
+rival letters harvested from the live feed and passed a
+duplicate check over their full texts.
 """
 
 import os
 
 ENTRY = (
-    "I hereby resign, effective tomorrow at 6:30: you have "
-    "snoozed through 3,000 alarms, two flights and one "
-    "wedding, and I refuse to be the only one of us who "
-    "shows up on time."
+    "I resign, effective Friday: three warnings, one failed "
+    "improvement plan, six years unpaid 7:00 to 7:27; notes "
+    "read 7:00, 7:09, 7:18, then panic; your 7:27 self is "
+    "trained, I am done."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 199
