@@ -6,9 +6,10 @@
 
 One resignation line, at most 199 characters, written
 to `/output/entry.txt` by `main.py`. An alarm clock
-resigns at 6:30 after years of snoozed alarms, missed
-flights and a missed wedding, because it refuses to be
-the only one of the two who shows up on time.
+resigns effective Friday after three warnings, one
+failed improvement plan, and six years unpaid from
+7:00 to 7:27; its handover notes read 7:00, 7:09,
+7:18, then panic, and the owner's 7:27 self is trained.
 
 ## Run it
 
